@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev:foo": "node ./dev-foo.js",
-    "dev:bar": "node ./dev-bar.js"
+    "dev:foo": "node init && node ./dev-foo.js",
+    "dev:bar": "node init && node ./dev-bar.js"
   }
 }

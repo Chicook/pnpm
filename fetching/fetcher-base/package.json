@@ -9,7 +9,7 @@
     "!*.map"
   ],
   "scripts": {
-    "start": "tsc --watch",
+    "start": "node init && tsc --watch",
     "lint": "eslint \"src/**/*.ts\"",
     "test": "pnpm run compile",
     "prepublishOnly": "pnpm run compile",

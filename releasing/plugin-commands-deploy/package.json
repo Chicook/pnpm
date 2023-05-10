@@ -16,7 +16,7 @@
     "node": ">=16.14"
   },
   "scripts": {
-    "start": "tsc --watch",
+    "start": "node init && tsc --watch",
     "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
     "registry-mock": "registry-mock",
     "test:jest": "jest",

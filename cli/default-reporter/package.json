@@ -9,7 +9,7 @@
     "!*.map"
   ],
   "scripts": {
-    "start": "tsc --watch",
+    "start": "node init && tsc --watch",
     "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
     "just-test-preview": "ts-node test --type-check",
     "_test": "jest",
